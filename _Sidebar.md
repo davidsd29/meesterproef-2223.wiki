@@ -1,10 +1,9 @@
-## Interactions
+## Interactie
 * [WerkWijze](https://github.com/davidsd29/meesterproef-2223/wiki/WerkWijze)
-* [Planningen](https://github.com/davidsd29/meesterproef-2223/wiki/Planningen)
 
 ## Process
-* [Debriefing](https://github.com/davidsd29/meesterproef-2223/wiki/Process)
-* [Debriefing](https://github.com/davidsd29/meesterproef-2223/wiki/Process)
+* [Process](https://github.com/davidsd29/meesterproef-2223/wiki/Process)
+* [Debriefing](https://github.com/davidsd29/meesterproef-2223/wiki/Debriefing)
 
 ## Reflectie
 * [Reflectie](https://github.com/davidsd29/meesterproef-2223/wiki/Reflectie)

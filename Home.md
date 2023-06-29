@@ -6,4 +6,3 @@ Reflectie: In dit gedeelte deel ik mijn overwegingen, leermomenten en persoonlij
 
 Werkwijze: Hier beschrijf ik de algemene aanpak en methodologie die ik heb gevolgd bij het uitvoeren van het "Plant Swap" project. Ik belicht de verschillende stappen en technieken die ik heb gebruikt om het project succesvol te maken, inclusief de gebruikte tools en technologieën.
 
-Besproken planningen: In dit gedeelte beschrijf ik de planningen die we als team hebben opgesteld om het "Plant Swap" project te organiseren en te structureren.
