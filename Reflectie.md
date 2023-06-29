@@ -1,0 +1,15 @@
+# Reflectie
+
+Terugkijkend op het project ben ik zeer tevreden met de resultaten die we hebben behaald. Het project is ontwikkeld met behulp van Next.js, een framework waar ik zelf nog niet eerder mee had gewerkt, en ook mijn ervaring met React was beperkt. Hierdoor heb ik enorm veel geleerd, zowel van de technologieën als van mijn teamleden. Het was een prettige werkomgeving waarin ik me op mijn gemak voelde.
+
+Ons team was goed samengesteld en iedereen had zijn eigen specialisatie. We hadden een designer, een full-stack developer en een front-end developer, waardoor iedereen zijn eigen rol had binnen het project. Echter, om het interessant te houden, hebben we ervoor gekozen om gezamenlijk bij te dragen aan alle taken. Bij het ontwerpproces hebben we bijvoorbeeld samen gebrainstormd en gekeken naar wat een mooie uitstraling zou zijn. Ook hebben we mensen die minder ervaring hadden met coderen de kans gegeven om te coderen, zodat ze zichzelf konden ontwikkelen in die vaardigheid.
+
+Dit samenwerkingselement heeft ervoor gezorgd dat we als team optimaal hebben kunnen profiteren van elkaars kennis en vaardigheden. We hebben elkaar gemotiveerd en gestimuleerd om buiten onze comfortzone te stappen en nieuwe dingen te leren. Het was een inspirerende ervaring waarbij iedereen zijn steentje heeft bijgedragen om het project tot een succes te maken.
+
+## Eigen bijdrage
+
+Als ik reflecteer op mijn eigen bijdragen aan het project, heb ik het gevoel dat ik meer had kunnen doen en meer had kunnen helpen. Een specifiek voorbeeld hiervan is toen ik besloot om iets nieuws te proberen, namelijk het maken van animaties in een programma genaamd Rive. Dit proces is vergelijkbaar met het bewerken van een video, omdat je assets creëert en deze per frame anders positioneert. Ik heb hieraan enige tijd besteed omdat het ons leuk leek om het in de applicatie te implementeren.
+
+Echter, het maken en implementeren van deze animaties bleek iets lastiger te zijn dan ik had verwacht. Naar mijn mening heb ik niet op tijd gecommuniceerd met mijn teamleden door te zeggen: "Hey jongens, ik denk dat we het beter op een andere manier kunnen aanpakken, want dit is best wel kut om te doen en verijst veel tijd." Hierdoor heb ik onnodig veel tijd besteed en kon ik die tijd beter benutten om een teamgenoot te ondersteunen en zijn werk iets lichter te maken, of om andere taken op te pakken. Dit was een leermoment voor mijzelf om tijdig aan de bel te trekken en mijn inzichten te delen.
+
+Hoewel ik trots ben op mijn inzet om iets nieuws te proberen en mijn bereidheid om tijd te investeren, realiseer ik me nu dat het belangrijk is om tijdig mijn twijfels en suggesties te uiten, zodat we als team effectiever kunnen samenwerken en efficiënter kunnen werken. Dit inzicht heeft me aangemoedigd om proactiever te zijn in mijn communicatie en om mijn waardevolle tijd en energie te richten op de juiste taken en ondersteuning binnen het team.
