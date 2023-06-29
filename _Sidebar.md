@@ -3,7 +3,8 @@
 * [Planningen](https://github.com/davidsd29/meesterproef-2223/wiki/Planningen)
 
 ## Process
-* [Process](https://github.com/davidsd29/meesterproef-2223/wiki/Process)
+* [Debriefing](https://github.com/davidsd29/meesterproef-2223/wiki/Process)
+* [Debriefing](https://github.com/davidsd29/meesterproef-2223/wiki/Process)
 
 ## Reflectie
 * [Reflectie](https://github.com/davidsd29/meesterproef-2223/wiki/Reflectie)
