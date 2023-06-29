@@ -32,7 +32,7 @@ Natuurlijk moesten we vanaf scratch beginnen maar nadat we bezig waren kreeg het
 
 | Before  | After   |
 |---|---|
-| <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/iteratie1.PNG" alt="Dit is een afbeelding van onze applicatie hoe het als eerst eruit zag" width="500" height="700"/> | <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/iteratie2.PNG" alt="Dit is een afbeelding van onze homepage na de eerste set code" width="500" height="700"/> |
+| <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/iteratie1.PNG" alt="Dit is een afbeelding van onze applicatie hoe het als eerst eruit zag" width="500" height="400"/> | <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/iteratie2.PNG" alt="Dit is een afbeelding van onze homepage na de eerste set code" width="500" height="400"/> |
 
 Ik had de taken om homepage en navigatie op me genomen. Ik heb hierbij een duidelijke richtlijn gevolgd die we als team hadden vastgesteld, zodat we een solide basis hadden om op voort te bouwen. Door deze aanpak kon ik snel reageren op eventuele nieuwe ontwerpkeuzes en deze naadloos implementeren, zonder dat ik de functionaliteit van de pagina's opnieuw hoefde te coderen.
 
@@ -148,12 +148,12 @@ Ik had wel mijn andere taak afgerond en had de taak van de planten overwie en he
 
 | Filter Mobile  | Filter Desktop   |
 |---|---|
-| <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/filter-mobile.PNG" alt="Dit is een afbeelding van de filter op een mobile scherm" width="200" height="500"/> | <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/filter-desktop.PNG" alt="Dit is een afbeelding vande filter scherm op desktop" width="800" height="600"/> |
+| <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/filter-mobile.PNG" alt="Dit is een afbeelding van de filter op een mobile scherm" width="200" height="500"/> | <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/filter-desktop.PNG" alt="Dit is een afbeelding vande filter scherm op desktop" width="800" height="400"/> |
 
 
 | Overview Mobile  | Overview Desktop   |
 |---|---|
-| <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/overview-mobile.PNG" alt="Dit is een afbeelding van de overview op een mobile scherm" width="200" height="500"/> | <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/overview-desktop.PNG" alt="Dit is een afbeelding van de overview scherm op desktop" width="800" height="600"/> |
+| <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/overview-mobile.PNG" alt="Dit is een afbeelding van de overview op een mobile scherm" width="200" height="500"/> | <img src="https://github.com/davidsd29/meesterproef-2223/blob/main/images/process/overview-desktop.PNG" alt="Dit is een afbeelding van de overview scherm op desktop" width="800" height="400"/> |
 
 Hiervan had ik een begin gemaakt. zodat ik de week erop met volle aandacht kon door bouwen.
 
